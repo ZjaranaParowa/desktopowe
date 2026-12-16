@@ -1,0 +1,34 @@
+﻿<Window x:Class="WpfApp4.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp4"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="321" Width="418">
+    <Grid Margin="0,0,10,-108">
+        <Label Content="Termin" HorizontalAlignment="Left" Margin="158,129,0,0" VerticalAlignment="Top" Width="45" Height="28" RenderTransformOrigin="0.358,1.447">
+            <Label.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform AngleX="1.216"/>
+                    <RotateTransform/>
+                    <TranslateTransform X="1.201"/>
+                </TransformGroup>
+            </Label.RenderTransform>
+        </Label>
+        <Label Content="Tytul" HorizontalAlignment="Left" Margin="171,47,0,0" VerticalAlignment="Top" Width="38"/>
+        <Button x:Name="klikej" Click="klikej_Clicked" Content="Dodaj" HorizontalAlignment="Left" Margin="190,194,0,0" VerticalAlignment="Top" Width="178" Height="78"/>
+        <DatePicker x:Name="data" HorizontalAlignment="Left" Margin="270,131,0,0" VerticalAlignment="Top" Width="138" Height="22"/>
+        <ListView x:Name="lista" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="0,0,303,110">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <TextBox x:Name="tyt" HorizontalAlignment="Left" Margin="288,55,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <Image Source="standard_hess_rudolf.jpg" HorizontalAlignment="Left" Height="62" Margin="110,207,0,0" VerticalAlignment="Top" Width="58"/>
+
+    </Grid>
+</Window>
